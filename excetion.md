@@ -1,10 +1,13 @@
 # Exceptions
 ### Necessity
 robust
+
 BUT: 
-~not adaptive for certain compilers?~
-Need researching
-seems Keil is good
+* ~not adaptive for certain compilers?~
+* Overhead
+  - Need researching
+
+? seems Keil is good
 ### Style
 - [X] std::exception
 - [ ] throw string / constant
