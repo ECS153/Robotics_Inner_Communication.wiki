@@ -35,4 +35,12 @@ Yes but not need as complicateed as TCP
 1. byte level
 
 # UML
+The behavior pattern for the client & sender
+
+![The behavior pattern for the client & sender](https://raw.githubusercontent.com/ECS153/Robotics_Inner_Communication/master/doc/1.png)
+
+The behavior pattern for the server & receiver
+
+![The behavior pattern for the server & receiver](https://raw.githubusercontent.com/ECS153/Robotics_Inner_Communication/master/doc/2.png)
+
 *__TODO__*
