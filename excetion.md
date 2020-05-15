@@ -21,8 +21,8 @@ StartSucceed();
 Wait();
 ConnectionAccept();
 ```
-#### XUnreconizableData
-Throw by
+#### ~XUnreconizableData~
+~Throw by~
 ```cpp
 Send(char *);
 Recv(char *);
@@ -35,26 +35,27 @@ ConnectionAccept();
 Send(char *);
 Recv(char *);
 ```
-#### XPortOccupied
+#### ~XPortOccupied~ Replaced by [XConnectionFail](#xconnectionfail)
 Throw by
 ```cpp
 Init(const string &, CEncryptor::ERole, TCommunicationHandler);
 ```
-#### XTxHandlerFail
+#### ~XTxHandlerFail~ XHandlerFail
 Throw by
 ```cpp
 Init(const string &, CEncryptor::ERole, TCommunicationHandler);
 Send(char *);
 Recv(char *);
 ```
-#### XRxHandlerFail
-Throw by
+#### ~XRxHandlerFail~
+~Throw by~
 ```cpp
 Init(const string &, CEncryptor::ERole, TCommunicationHandler);
 Send(char *);
 Recv(char *);
 ```
 #### XBufferOverflow
+?? Necessary?
 Throw by
 ```cpp
 Recv(char *);
